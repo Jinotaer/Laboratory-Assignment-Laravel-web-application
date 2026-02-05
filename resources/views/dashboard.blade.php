@@ -15,6 +15,6 @@
                     <p>We're glad to have you here.</p>
                 </div>
             </div>
-        </div>F
+        </div>
     </div>
 </x-app-layout>
